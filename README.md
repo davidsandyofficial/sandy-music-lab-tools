@@ -46,6 +46,36 @@ tools/<tool>/script.js    tool logic + hover effects
 
 Copy the three files, or paste the `.smlt` block plus the CSS and JS into your page. Dark mode turns on when `<html data-theme="dark">` is set.
 
+## Attribution & Embedding
+
+If you host, fork, or embed these tools, please keep the visible attribution link to the original live page on my site. When you embed one in an iframe, add the matching credit below the iframe:
+
+**Chord Transposer & Capo Finder**
+
+```html
+<p><a href="https://sandymusiclab.com/tools/chord-transposer/">Chord Transposer &amp; Capo Finder</a> by David Sandy, originally published on <a href="https://sandymusiclab.com/">sandymusiclab.com</a>.</p>
+```
+
+**Delay Time Calculator**
+
+```html
+<p><a href="https://sandymusiclab.com/tools/delay-time-calculator/">Delay Time Calculator</a> by David Sandy, originally published on <a href="https://sandymusiclab.com/">sandymusiclab.com</a>.</p>
+```
+
+**String Gauge Finder**
+
+```html
+<p><a href="https://sandymusiclab.com/tools/string-gauge-finder/">String Gauge Finder</a> by David Sandy, originally published on <a href="https://sandymusiclab.com/">sandymusiclab.com</a>.</p>
+```
+
+**Pedal Power Calculator**
+
+```html
+<p><a href="https://sandymusiclab.com/tools/pedal-power-calculator/">Pedal Power Calculator</a> by David Sandy, originally published on <a href="https://sandymusiclab.com/">sandymusiclab.com</a>.</p>
+```
+
+If you copy only a tool's `.smlt` block, keep the attribution footer inside that block.
+
 ## Credit
 
 The code is MIT licensed, so you can use it freely. If you use it on a public page, a credit link back is appreciated:
