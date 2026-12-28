@@ -1,5 +1,11 @@
 # 🎸 Sandy Music Lab Tools
 
+**[▶ Try it live: https://sandymusiclab.com/tools/](https://sandymusiclab.com/tools/)**
+
+[![License](https://img.shields.io/github/license/davidsandyofficial/sandy-music-lab-tools)](LICENSE) [![Live demo](https://img.shields.io/badge/demo-try%20live-brightgreen)](https://sandymusiclab.com/tools/)
+
+Part of [Sandy Music Lab](https://sandymusiclab.com/).
+
 Free, dependency-free **vanilla JavaScript guitar & music tools**: a chord transposer, delay time calculator, string gauge finder and pedal power calculator. Each one is a single HTML snippet with one CSS file and one JS file. There's no build step and no framework, and they work in light and dark mode.
 
 **▶ Use the live tools:** [sandymusiclab.com/tools](https://sandymusiclab.com/tools/)
